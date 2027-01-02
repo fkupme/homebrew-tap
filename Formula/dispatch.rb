@@ -1,8 +1,8 @@
 class Dispatch < Formula
   desc "Hub and owner dashboard for a team of Claude Code agents"
   homepage "https://github.com/fkupme/dispatch"
-  url "https://github.com/fkupme/dispatch/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "56178088e56f39d2c29775ec0829e8c82ab3cf6aad97067045a5f45c74bc62c4"
+  url "https://github.com/fkupme/dispatch/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "9786f4d02bab9835c3875700a01beb52e4568f9d713a3a00cba962dc5f5aec7c"
   license "Apache-2.0"
 
   uses_from_macos "python"
